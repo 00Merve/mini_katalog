@@ -14,7 +14,7 @@
 - **Dart SDK:** `3.14.3`
 - **DevTools:** `2.61.0`
 - **UI & Tasarım:** Flutter Material 3 (`useMaterial3: true`)
--
+
 ## Temel Özellikler
 
 - **Ana Sayfa (`CatalogHomePage`):** `CustomScrollView`, `SliverToBoxAdapter` ve `SliverGrid` ile iki sütunlu ürün grid yapısı; kategori filtreleme (`Tümü`, `Elektronik`, `Aksesuar`, `Ev & Yaşam`), arama çubuğu, fiyat sıralama ve favori filtreleme.
@@ -27,13 +27,11 @@
 ```text
 mini_katalog/
 ├── screenshots/
-│   ├── mini katalog.jpeg
-│   ├── Ürün ana sayfa .png
-│   ├── Ürün anasayfa2.png
-│   ├── Ürünanasayfa3.png
-│   ├── Ürün açıklama.png
-│   ├── Ürün favoriler.png
-│   └── Ürün sepetle.png
+│   ├── mini_katalog anasayfa.jpeg
+│   ├── mini_katalog ansayfa2.jpeg
+│   ├── mini_katalog faviriler.jpeg
+│   ├── mini_katalog sepet.jpeg
+│   └── mini_katalog ürün açıklaması.jpeg
 ├── lib/
 │   ├── main.dart                    # MaterialApp, tema ve named route tanımları
 │   ├── models/
@@ -51,17 +49,16 @@ mini_katalog/
    ```bash
    flutter --version
    flutter doctor
- 2.  Repoyu Klonlayın ve Proje Klasörüne Girin:
-   git clone <REPOSITORY_URL>
-cd mini_katalog
-3. Bağımlıkları yükleyin 
-flutter pub get
-4.Kod analizi çalıştırın 
-flutter analyze
-5.Emülatörü başlat ve uygulama calıştır
-flutter emulators
-6. Pixel9 emülatör başlat
-flutter emulators --launch <PIXEL_9_EMULATOR_ID>
-7.kontrol et ve başlat
-flutter devices
-flutter run
+ 2. Repoyu Klonlayın ve Proje Klasörüne Girin:
+   git clone https://github.com/00Merve/mini_katalog.git
+  cd mini_katalog
+ 3. Bağımlıkları yükleyin 
+   flutter pub get
+ 4. Kod analizi çalıştırın 
+   flutter analyze
+ 5. Emülatörleri listeleyin ve Android Studio üzerinden Pixel 9 emülatörünü (veya fiziksel   Android cihazı) başlatın:
+   flutter emulators
+   flutter emulators --launch <PIXEL_9_EMULATOR_ID>
+ 6. kontrol et ve başlat
+   flutter devices
+   flutter run
